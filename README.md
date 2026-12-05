@@ -1,4 +1,4 @@
-# Otro404
+# Metáfora ∞
 
 Un texto que aparece letra a letra sobre fondo negro, con el pulso de un cursor, y por debajo un mar de código que respira bajo la luna.
 
